@@ -1,0 +1,228 @@
+.home {
+  background: #f5f9f8;
+}
+.home .nav {
+  min-height: 76px;
+  padding: 14px 0;
+}
+.home .nav .brand {
+  gap: 7px;
+  font-size: 1.1rem;
+  letter-spacing: -.02em;
+}
+.home nav a {
+  color: #2e535a;
+}
+.home .landing {
+  background: linear-gradient(124deg, #0b2234 30%, #123649);
+  color: #f4fbff;
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 52px);
+  margin-top: 0;
+  padding: clamp(26px, 5vw, 56px);
+  border-radius: 24px;
+}
+.landing h1 {
+  font-size: clamp(2.45rem, 5vw, 4rem);
+  letter-spacing: -.055em;
+  line-height: 1.02;
+  margin: 0 0 20px;
+  text-wrap: balance;
+}
+.landing-copy > p {
+  color: #d4e7ec;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  margin: 0 0 10px;
+  max-width: 34ch;
+}
+.landing .button {
+  margin-bottom: 10px;
+}
+.landing .button:hover {
+  background: #83f3d7;
+}
+.landing .button:focus-visible {
+  outline-color: #f3fbff;
+}
+.landing small,
+.landing-demo figcaption {
+  display: block;
+  color: #b8d2d9;
+  font-size: .83rem;
+}
+.landing-demo {
+  margin: 0;
+  min-width: 0;
+}
+.landing-demo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #567680;
+  border-radius: 12px;
+}
+.landing-demo figcaption {
+  margin-top: 10px;
+}
+.quick-start, .release-preview {
+  padding: clamp(10px, 3vw, 28px) 0;
+}
+.quick-start h2, .release-preview h2 {
+  margin: 0 0 20px;
+}
+.quick-start ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+.quick-start li {
+  background: #fff;
+  border: 1px solid #d8e6e4;
+  border-radius: 14px;
+  padding: 20px;
+}
+.quick-start span {
+  display: block;
+  color: #415e68;
+  margin-top: 4px;
+}
+.quick-start p, .scope-note {
+  color: #415e68;
+  margin: 0;
+}
+.release-preview {
+  border-block: 1px solid #d8e6e4;
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(20px, 4vw, 52px);
+}
+.release-version {
+  color: #126f62;
+  font-size: .88rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+.release-preview dl {
+  margin: 0;
+  display: grid;
+  gap: 15px;
+}
+.release-preview dt {
+  font-weight: 700;
+}
+.release-preview dd {
+  margin: 2px 0 0;
+  color: #415e68;
+}
+.scope-note {
+  max-width: 72ch;
+  margin-bottom: 30px;
+  font-size: .92rem;
+}
+.home footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+.home footer div {
+  display: flex;
+  gap: 18px;
+}
+@media (max-width: 760px) {
+  .home .landing, .quick-start ol, .release-preview {
+    grid-template-columns: 1fr;
+  }
+  .home .landing {
+    gap: 26px;
+  }
+  .quick-start ol {
+    gap: 10px;
+  }
+  .release-preview h2 {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 420px) {
+  .home header, .home main, .home footer {
+    width: calc(100% - 28px);
+  }
+  .home .nav {
+    gap: 8px;
+  }
+}
+
+
+.wire-reference {
+  max-width: 1040px;
+  padding: 16px 0 0;
+}
+.wire-reference h1 {
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  letter-spacing: -.045em;
+  line-height: 1.04;
+  margin: 0 0 12px;
+}
+.wire-reference > p:not(.release-version) {
+  max-width: 70ch;
+  color: #415e68;
+}
+.wire-reference section {
+  margin: 44px 0;
+}
+.wire-reference section h2 {
+  margin: 0;
+}
+.wire-reference section p {
+  color: #415e68;
+  max-width: 78ch;
+}
+.wire-reference table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d3e1e3;
+  border-radius: 13px;
+}
+.wire-reference th, .wire-reference td {
+  text-align: left;
+  vertical-align: top;
+  padding: 13px 16px;
+  overflow-wrap: anywhere;
+}
+.wire-reference thead {
+  background: #102a3d;
+  color: #eef8fb;
+}
+.wire-reference thead th:first-child {
+  width: 37%;
+}
+.wire-reference thead th:nth-child(2) {
+  width: 23%;
+}
+.wire-reference tbody th, .wire-reference tbody td {
+  border-top: 1px solid #dce8e7;
+}
+.wire-reference tbody td:nth-child(2) {
+  color: #086c5b;
+  font-weight: 700;
+}
+.wire-reference tbody tr:nth-child(even) {
+  background: #f3f8f8;
+}
+@media (max-width: 520px) {
+  .wire-reference th, .wire-reference td {
+    padding: 9px 7px;
+    font-size: .82rem;
+    line-height: 1.4;
+  }
+}

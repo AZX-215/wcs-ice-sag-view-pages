@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wire conversions, conductor charts and communication rules used by Ice Sag View for Katapult Pro.">
+  <title>Wire conversions · Ice Sag View</title>
+  <link rel="icon" href="assets/icon-v284-128.png">
+  <link rel="stylesheet" href="assets/site-v270.css">
+  <link rel="stylesheet" href="assets/home.css">
+</head>
+<body class="home">
+  <header class="nav">
+    <a class="brand" href="./"><img src="assets/icon-v284-128.png" width="42" height="42" alt="">Ice Sag View</a>
+    <nav aria-label="Site navigation"><a href="./">Home</a><a href="support.html">Support</a></nav>
+  </header>
+  <main class="wire-reference">
+    <h1>Wire conversions</h1>
+    <p class="release-version">Version 2.8.4 in testing</p>
+    <p>Ice Sag View retains the recorded wire name and shows the lookup used in the preview details. The same conversion applies in Ice Sag and Sag Curve, using the active Existing or Make Ready heights.</p>
+
+    <section aria-labelledby="ref-0">
+      <h2 id="ref-0">Worksheet conversions</h2>
+      <p>The FE411 sag sheet also has direct columns for #6 CU, #6 ACW, #4 ACSR, #2 AAAC, 1/0 ACSR, 3/0 ACSR, and #4, 1/0 and 4/0 ACSR triplex.</p>
+      <table aria-labelledby="ref-0">
+        <thead><tr><th scope="col">Recorded wire or application</th><th scope="col">Sag reference</th><th scope="col">When it applies</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">#3–#6 Copperweld (including ACW, CW and CWC)</th><td>#6 ACW</td><td>FE411 Copperweld range.</td></tr>
+          <tr><th scope="row">Bare #4 copper</th><td>#4 ACSR</td><td>CS 08-010 conductor mapping.</td></tr>
+          <tr><th scope="row">Bare #4 AAAC</th><td>#4 ACSR</td><td>FE411 wire-spec mapping.</td></tr>
+          <tr><th scope="row">Bare #2 copper</th><td>1/0 ACSR</td><td>CS 08-010 conductor mapping.</td></tr>
+          <tr><th scope="row">Bare #2 ACSR</th><td>#2 AAAC</td><td>FE411 worksheet column.</td></tr>
+          <tr><th scope="row">Bare 2/0 copper neutral</th><td>1/0 ACSR</td><td>CS 08-010 neutral mapping.</td></tr>
+          <tr><th scope="row">Bare 2/0 copper primary</th><td>3/0 ACSR</td><td>FE411 primary worksheet column. The CS 08-010 spacing calculator uses 336 AAC.</td></tr>
+          <tr><th scope="row">#4 AAAC triplex with #4 AAAC messenger, including Barnacle</th><td>#4 ACSR TPX</td><td>FE411 worksheet column for this triplex construction.</td></tr>
+          <tr><th scope="row">#1/0 ACW TPX</th><td>1/0 ACSR TPX</td><td>Approved worksheet alias for this recorded spec.</td></tr>
+          <tr><th scope="row">Power drop with no recorded wire spec</th><td>#4 ACSR TPX</td><td>FE411 service-drop worksheet column. The actual wire spec remains unknown.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="ref-1">
+      <h2 id="ref-1">Temporary worksheet substitutes</h2>
+      <p>The substitute appears alongside the original wire spec. Where a chart exists for the recorded construction, the preview uses its supported lookup.</p>
+      <table aria-labelledby="ref-1">
+        <thead><tr><th scope="col">Recorded wire or application</th><th scope="col">Sag reference</th><th scope="col">When it applies</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Covered #4 ACSR Butternut</th><td>Bare #4 ACSR</td><td>Approved covered-conductor substitute.</td></tr>
+          <tr><th scope="row">Covered 1/0 ACSR Almond</th><td>Bare 1/0 ACSR</td><td>Approved covered-conductor substitute.</td></tr>
+          <tr><th scope="row">Bare #1 CU</th><td>Bare 1/0 ACSR</td><td>Neutral traces.</td></tr>
+          <tr><th scope="row">Bare 1/0 CU</th><td>Bare 1/0 ACSR</td><td>Neutral traces.</td></tr>
+          <tr><th scope="row">3/0 AAAC Amherst</th><td>3/0 ACSR</td><td>Awaiting an exact chart.</td></tr>
+          <tr><th scope="row">397.5 kcmil AAC Canna</th><td>3/0 ACSR</td><td>Awaiting an exact chart.</td></tr>
+          <tr><th scope="row">556.5 kcmil AAC Dahlia</th><td>3/0 ACSR</td><td>Awaiting an exact chart.</td></tr>
+          <tr><th scope="row">336.4 kcmil ACSR Merlin</th><td>3/0 ACSR</td><td>Bare conductor.</td></tr>
+          <tr><th scope="row">#4 AAAC duplex (Whippet)</th><td>#4 ACSR TPX or 1/0 ACSR TPX</td><td>Power drop uses #4. Verified pole-to-pole secondary uses 1/0.</td></tr>
+          <tr><th scope="row">#2 AAAC triplex (Shrimp)</th><td>#4 ACSR TPX or 1/0 ACSR TPX</td><td>Power drop uses #4. Verified pole-to-pole secondary uses 1/0.</td></tr>
+          <tr><th scope="row">336.4 kcmil triplex with ACSR messenger (Cowry)</th><td>1/0 ACSR TPX</td><td>Verified pole-to-pole secondary.</td></tr>
+          <tr><th scope="row">336.4 kcmil AAC quadruplex (Lippizaner)</th><td>1/0 ACSR TPX</td><td>Verified pole-to-pole secondary.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="ref-2">
+      <h2 id="ref-2">Conductor-specific FirstEnergy charts</h2>
+      <p>These use published final sag at 32°F with ½-inch radial ice. Select a verified ruling span or use Chart preview when one unshaded band covers the span.</p>
+      <table aria-labelledby="ref-2">
+        <thead><tr><th scope="col">Recorded assembly</th><th scope="col">Sag reference</th><th scope="col">Chart condition</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">336.4 kcmil AAC Tulip (19 strand)</th><td>CS 04-604</td><td>Bare AAC</td></tr>
+          <tr><th scope="row">477 kcmil ACSR Pelican (18/1)</th><td>CS 04-605</td><td>Bare ACSR</td></tr>
+          <tr><th scope="row">636 kcmil AAC Orchid (37 strand)</th><td>CS 04-606</td><td>Bare AAC</td></tr>
+          <tr><th scope="row">795 kcmil AAC Arbutus (37 strand)</th><td>CS 04-609</td><td>Bare AAC</td></tr>
+          <tr><th scope="row">#6 duplex Shepherd with #6 ACSR messenger</th><td>CS 04-622</td><td>Duplex</td></tr>
+          <tr><th scope="row">1/0 quadruplex Costena with 1/0 ACSR messenger</th><td>CS 04-636</td><td>Quadruplex</td></tr>
+          <tr><th scope="row">4/0 quadruplex Appaloosa with 4/0 ACSR messenger</th><td>CS 04-638</td><td>Quadruplex</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="ref-3">
+      <h2 id="ref-3">Communication rules</h2>
+      <p>Sag Curve scales the communications increment by the selected section’s position.</p>
+      <table aria-labelledby="ref-3">
+        <thead><tr><th scope="col">Recorded wire or trace type</th><th scope="col">Preview category</th><th scope="col">Sag increment</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Fiber and CATV, including coax</th><td>Fiber / CATV</td><td>0.5% of span under 300 ft. 1.0% at 300 ft and above.</td></tr>
+          <tr><th scope="row">ADSS and communication drops</th><td>ADSS / communication drop</td><td>0.5% of span under 300 ft. 1.0% at 300 ft and above.</td></tr>
+          <tr><th scope="row">Copper telecom / Telco</th><td>Copper / Telco</td><td>1.5% under 200 ft, 1.6% from 200 ft to under 300 ft, 1.7% at 300 ft and above.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="scope-note">A preview with a missing chart row, an unverified application, or an ambiguous attachment displays a review message. Standalone strand and guy wires, tree wire, and the primary applications of the two copper-neutral substitutes are outside these mappings.</p>
+  </main>
+  <footer><span>An independent extension for Katapult Pro.</span><div><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></footer>
+</body>
+</html>

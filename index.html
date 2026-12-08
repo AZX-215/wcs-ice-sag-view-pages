@@ -1,11 +1,66 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="View ice-sag adjustments in real time in Katapult Pro Maps and Photos."><title>Ice Sag View</title><link rel="icon" href="assets/icon-v2-128.png"><link rel="stylesheet" href="assets/site-v270.css"></head>
-<body><header class="nav"><a class="brand" href="./"><img src="assets/ice-sag-mark-v2.svg" width="44" height="44" alt="">Ice Sag View</a><nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
-<main><section class="hero"><div><span class="pill">VERSION 2.7.8</span><h1>ICE SAG VIEW <small>for Katapult</small></h1><p class="lead">See ice sag in real time while planning make-ready work.</p><p>Turn Ice Sag on or off in Maps or Photos View. The preview follows Make Ready View automatically.</p><a class="button" href="#how">How to use it</a> <a class="subtle" href="support.html">Support</a></div><div class="visual"><div class="diagram"><svg viewBox="0 0 360 218" width="360" height="218" role="img" aria-labelledby="sag-diagram-title sag-diagram-desc"><title id="sag-diagram-title">Vertical ice sag</title><desc id="sag-diagram-desc">The white curve is the original wire. The mint curve is the lower adjusted wire. The white double arrow measures the vertical difference at midspan.</desc><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34V137 M332 34V137" stroke="#56e4bf" stroke-width="4"/><path d="M28 34 Q180 82 332 34" stroke="#f4fbff" stroke-width="5"/><path d="M28 34 Q180 218 332 34" stroke="#56e4bf" stroke-width="5"/><path d="M180 66V118 M173 73L180 66L187 73 M173 111L180 118L187 111" stroke="#f4fbff" stroke-width="3"/></g><text x="180" y="159" text-anchor="middle" fill="#f4fbff" font-size="15" font-weight="600">Vertical sag</text><g font-size="13" fill="#d1e5e9"><path d="M39 192H66" stroke="#f4fbff" stroke-width="4" stroke-linecap="round"/><text x="75" y="197">Original wire</text><path d="M191 192H218" stroke="#56e4bf" stroke-width="4" stroke-linecap="round"/><text x="227" y="197">Adjusted wire</text></g></svg></div><p>Illustrative sag diagram</p></div></section>
-<section><h2>Features</h2><div class="cards"><article><h3>Power and communications</h3><p>Preview supported individual power conductors and existing and proposed communication cables.</p></article><article><h3>Existing and make-ready heights</h3><p>Whole-inch labels update as you switch Make Ready View on or off.</p></article><article><h3>Movable toolbar</h3><p>Unlock the toolbar, drag it where you want it, then lock it. Your position is saved locally.</p></article></div></section>
-<section id="how"><h2>How to use it</h2><ol class="steps"><li><strong>Open a midspan.</strong> Choose a calibrated midspan photo in Maps or Photos View in a supported Katapult Pro job.</li><li><strong>Switch on Ice Sag.</strong> Click Ice Sag to turn on the preview. Hover over the button for calculation details.</li><li><strong>Switch off.</strong> Turn Ice Sag off before editing measurements or moves.</li></ol></section>
-<section aria-labelledby="demo-title"><h2 id="demo-title">See Ice Sag View in action</h2><figure style="margin:0;background:white;border:1px solid #dce8e7;border-radius:16px;overflow:hidden"><img src="assets/installed-extension-demo-v278-1280x800.png" width="1280" height="800" loading="lazy" style="display:block;width:100%;height:auto" alt="Ice Sag View showing adjusted wire heights in a synthetic example"><figcaption style="padding:16px 24px;color:#506b75">Ice Sag View running on a synthetic example span.</figcaption></figure></section>
-<section><h2>What’s new in 2.7.8</h2><p>Ice Sag can use both pole attachments when a supporting pole is recorded as a reference node and the wire trace and measurements confirm the attachment. Hover over the control to see which wires need more information.</p></section>
-<section class="note"><h2>Calculation and privacy</h2><p>Communication adjustments use span-length-based percentages. Power adjustments use conductor-specific lookup tables. Ice Sag View is a visual aid, not a clearance or loading analysis.</p><p>Preview changes are not saved to job records. Read the <a href="privacy.html">privacy policy</a> and <a href="support.html">support guide</a>.</p></section></main>
-<footer>Independent Chrome extension · Not affiliated with Katapult or any utility. <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview ice-loaded midspan wire heights in Katapult Pro Maps and Photos.">
+  <title>Ice Sag View for Katapult Pro</title>
+  <link rel="icon" href="assets/icon-v284-128.png">
+  <link rel="stylesheet" href="assets/site-v270.css">
+  <link rel="stylesheet" href="assets/home.css">
+</head>
+<body class="home">
+  <header class="nav">
+    <a class="brand" href="./">
+      <img src="assets/icon-v284-128.png" width="42" height="42" alt="">
+      Ice Sag View
+    </a>
+    <nav aria-label="Site navigation">
+      <a href="wire-conversions.html">Wire conversions</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main>
+    <section class="landing" aria-labelledby="intro">
+      <div class="landing-copy">
+        <h1 id="intro">See ice sag where you work.</h1>
+        <p>Preview ice-loaded wire heights in Katapult Pro Maps and Photos while you plan make-ready work.</p>
+        <a class="button" href="https://chromewebstore.google.com/detail/ice-sag-view/kblllflkeikjjenjabenclbcphpdodfk">Get Ice Sag View</a>
+        <small>Chrome Web Store · Version 2.7.8</small>
+      </div>
+      <figure class="landing-demo">
+        <img src="assets/ice-sag-preview-v284.png" width="1280" height="800" alt="Ice Sag View displays existing and adjusted wire heights on a demonstration span.">
+        <figcaption>Version 2.8.4 preview on a demo span</figcaption>
+      </figure>
+    </section>
 
+    <section id="guide" class="quick-start" aria-labelledby="guide-title">
+      <h2 id="guide-title">Preview a span</h2>
+      <ol>
+        <li><strong>Open a midspan photo.</strong><span>Choose a calibrated section with traced wires in Maps or Photos.</span></li>
+        <li><strong>Turn on Ice Sag.</strong><span>View adjusted wire heights in whole inches. Hover for the lookup and any missing inputs.</span></li>
+        <li><strong>Check both conditions.</strong><span>Use Make Ready View to switch between existing and planned heights.</span></li>
+      </ol>
+      <p>Turn the preview off before editing measurements or moves.</p>
+    </section>
+
+    <section class="release-preview" aria-labelledby="preview-title">
+      <div>
+        <p class="release-version">Version 2.8.4 in testing</p>
+        <h2 id="preview-title">Sag at the section you’re viewing</h2>
+      </div>
+      <dl>
+        <div><dt>Sag Curve</dt><dd>Uses a parabolic curve to estimate sag at the photographed section and shows its distance from each support.</dd></div>
+        <div><dt>Elevation</dt><dd>Uses stored Google Elevation at both supports and the section. The curve uses flat ground when elevation data is missing.</dd></div>
+        <div><dt>Chart preview</dt><dd>Uses an available chart reference when one unshaded band matches. Select a verified ruling span when you know it.</dd></div>
+      </dl>
+    </section>
+
+    <p class="scope-note">Ice Sag View helps you review individual wires. Verify clearances and loading separately. Previews run in the browser and leave saved job records intact.</p>
+  </main>
+  <footer>
+    <span>An independent extension for Katapult Pro.</span>
+    <div><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+  </footer>
+</body>
+</html>
