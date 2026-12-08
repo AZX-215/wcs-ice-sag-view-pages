@@ -47,8 +47,7 @@
 .landing .button:focus-visible {
   outline-color: #f3fbff;
 }
-.landing small,
-.landing-demo figcaption {
+.landing small {
   display: block;
   color: #b8d2d9;
   font-size: .83rem;
@@ -63,9 +62,6 @@
   height: auto;
   border: 1px solid #567680;
   border-radius: 12px;
-}
-.landing-demo figcaption {
-  margin-top: 10px;
 }
 .quick-start, .release-preview {
   padding: clamp(10px, 3vw, 28px) 0;
